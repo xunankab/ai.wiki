@@ -5,6 +5,7 @@ Welcome to XunanKab Artificial Intelligence Wiki!
 - [0](https://www.pugetsystems.com/labs/hpc/Build-TensorFlow-CPU-with-MKL-and-Anaconda-Python-3-6-using-a-Docker-Container-1133/)
 - [1](https://software.intel.com/en-us/articles/intel-optimization-for-tensorflow-installation-guide)
 - [2](https://github.com/fpgadeveloper/pynq-ncs-yolo)
+- [3](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/intel-bigdl.inteldsvm)
 
 ```sh
 root@c82e58c5f12c:/# python
