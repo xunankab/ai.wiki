@@ -31,3 +31,7 @@ Type "help", "copyright", "credits" or "license" for more information.
  took 9.2707760334 seconds
 >>> 
 ```
+
+```sh
+$ python -c "import tensorflow; print(tensorflow.pywrap_tensorflow.IsMklEnabled()"
+```
